@@ -1,31 +1,39 @@
 ACADEMIA TESERACTO · LABORATORIO DE DIBUJO TÉCNICO II
-Edición de estudio por bloques · 26 de noviembre de 2026
+Edición 4.0 · Atajos geométricos y ejecución con instrumentos · 26/11/2026
 
 QUÉ CONTIENE
-- 20 accesos originales de la web publicada, sin eliminar ninguna lámina ni etapa.
-- 39 casos originales: 790 etapas originales agrupadas en 199 bloques (4–7 bloques por caso).
-- Elipse: 4 apartados y 18 guías originales, a partir de las páginas 3–7 del PDF.
-- 24 accesos en la portada, 7 categorías.
-- HTML, CSS, JavaScript, SVG e imágenes locales. Sin dependencias de Netlify, instalaciones, cuentas ni servidor.
-- El modo compacto no sustituye las instrucciones originales: las agrupa para memorizar y navegar.
+- 24 accesos de temario: 20 tutoriales originales (39 casos, 790 etapas),
+  más 4 apartados de elipse (18 guías, 164 operaciones).
+- 13 construcciones alternativas con 152 operaciones guiadas y 41 bloques de memoria.
+  No son meros resúmenes: se reutilizan radios, mediatrices, semejanzas, normales
+  y simetrías para eliminar construcciones auxiliares cuando se ha demostrado la equivalencia.
+- 120 comprobaciones geométricas automáticas, además de explicaciones deductivas.
+  En las dos variantes CPP se han comparado centros y radios con los círculos originales.
+- 10 recetas de instrumentos con esquemas: regla, compás, escuadra y cartabón,
+  mediatriz, bisectriz, transporte, ángulos (incluido transportador), Tales y simetría.
+- Lámina y operación activa simultáneas. La guía original sigue accesible desde cada ejercicio.
+- HTML, CSS, JavaScript, SVG e imágenes locales. No requiere Netlify ni servidor.
+- No incorpora parábola ni hipérbola.
 
-PUBLICAR EN GITHUB PAGES
-1. Descomprime este ZIP: index.html, .nojekyll, catalogo.json, las carpetas ejercicios y recursos
-   deben quedar directamente en la raíz del repositorio (no dentro de otra carpeta).
-2. En GitHub, en la cuenta de Academia Teseracto, crea un repositorio público, por ejemplo dibujo-tecnico.
-3. Add file → Upload files. Arrastra el contenido descomprimido completo, incluidas las carpetas.
-   Haz Commit changes en la rama main. Si tu sistema no muestra .nojekyll, créalo como archivo vacío desde GitHub.
-4. Settings → Pages → Build and deployment → Source: Deploy from a branch.
-   Selecciona main y / (root); Save.
-5. Cuando finalice el despliegue, abre la URL que GitHub muestre en Pages.
-   Si la cuenta es academia-teseracto y el repositorio es dibujo-tecnico:
+IMPORTANTE SOBRE LOS NÚMEROS
+Las etapas de las guías anteriores incluyen observación, teoría y revisión.
+Las operaciones de los atajos pueden incluir más de un trazo físico. No se presenta
+la diferencia de contadores como porcentaje de trazos eliminados. La reducción real
+se explica y demuestra por separado en cada alternativa. Los datos de fotografías
+se representan mediante la geometría exacta que describen.
+
+CÓMO ACTUALIZAR EL GITHUB PAGES EXISTENTE
+1. Descomprime este ZIP. En la raíz deben quedar index.html, atajos.html,
+   instrumentos.html, .nojekyll, catalogo.json y las carpetas ejercicios y recursos.
+2. En el repositorio academia-teseracto/dibujo-tecnico, rama main, utiliza Add file →
+   Upload files para subir el contenido completo descomprimido. Sustituye los archivos
+   que ya existan. NO subas el ZIP como archivo cerrado y no crees una carpeta extra.
+3. Confirma Commit changes. No necesitas cambiar Settings → Pages si ya está
+   configurado para main y / (root). Conserva .nojekyll; si no se ve en tu ordenador,
+   el archivo vacío que ya existe en GitHub puede quedarse.
+4. Cuando acabe el nuevo despliegue, abre:
    https://academia-teseracto.github.io/dibujo-tecnico/
-   La URL es una propuesta, no un sitio publicado todavía.
+   Si ves la versión previa, recarga sin caché o abre una ventana privada.
+   Esta edición no se ha desplegado directamente desde el asistente.
 
-Abrir sin publicar: descomprime la carpeta y abre index.html.
-No subas el ZIP cerrado a GitHub: sube sus archivos y carpetas.
-
-NOTA SOBRE LAS LÁMINAS
-Se conserva el contenido original de la web de Netlify que se recuperó y comparó con su portada.
-La sección de elipse emplea diagramas propios de construcción y referencias a las páginas 3–7 del PDF facilitado.
-No se integra parábola ni hipérbola.
+Para probar en local: abre index.html tras descomprimir.

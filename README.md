@@ -1,7 +1,7 @@
-# Academia Teseracto · Dibujo Técnico II
+# Academia Teseracto · Dibujo Técnico II · Edición 4
 
 Abre `index.html` tras descomprimir. Web estática autónoma para GitHub Pages.
 
-**Estudio:** primero memoriza el guion de bloques; después ejecuta cada trazo del bloque con sus instrumentos, consultando la lámina original. El apartado de elipse contiene dibujos progresivos con teoría, métodos de trazado, tangentes e intersecciones.
+**Estudio:** memoriza el patrón; ejecuta una operación por vez con la lámina y la colocación del instrumento a la vista. Para los casos con construcción equivalente más corta, usa **Atajos geométricos verificados**. La guía original se conserva como referencia. La sección de elipse recorre únicamente el tema solicitado.
 
-Las instrucciones de publicación se encuentran en `LEEME_PUBLICAR.txt`.
+Lee `LEEME_PUBLICAR.txt` para actualizar el repositorio existente. Las comprobaciones matemáticas se ejecutan al cargar `recursos/atajos-datos.js`.
