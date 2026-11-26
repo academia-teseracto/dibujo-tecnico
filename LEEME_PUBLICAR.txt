@@ -1,0 +1,31 @@
+ACADEMIA TESERACTO · LABORATORIO DE DIBUJO TÉCNICO II
+Edición de estudio por bloques · 26 de noviembre de 2026
+
+QUÉ CONTIENE
+- 20 accesos originales de la web publicada, sin eliminar ninguna lámina ni etapa.
+- 39 casos originales: 790 etapas originales agrupadas en 199 bloques (4–7 bloques por caso).
+- Elipse: 4 apartados y 18 guías originales, a partir de las páginas 3–7 del PDF.
+- 24 accesos en la portada, 7 categorías.
+- HTML, CSS, JavaScript, SVG e imágenes locales. Sin dependencias de Netlify, instalaciones, cuentas ni servidor.
+- El modo compacto no sustituye las instrucciones originales: las agrupa para memorizar y navegar.
+
+PUBLICAR EN GITHUB PAGES
+1. Descomprime este ZIP: index.html, .nojekyll, catalogo.json, las carpetas ejercicios y recursos
+   deben quedar directamente en la raíz del repositorio (no dentro de otra carpeta).
+2. En GitHub, en la cuenta de Academia Teseracto, crea un repositorio público, por ejemplo dibujo-tecnico.
+3. Add file → Upload files. Arrastra el contenido descomprimido completo, incluidas las carpetas.
+   Haz Commit changes en la rama main. Si tu sistema no muestra .nojekyll, créalo como archivo vacío desde GitHub.
+4. Settings → Pages → Build and deployment → Source: Deploy from a branch.
+   Selecciona main y / (root); Save.
+5. Cuando finalice el despliegue, abre la URL que GitHub muestre en Pages.
+   Si la cuenta es academia-teseracto y el repositorio es dibujo-tecnico:
+   https://academia-teseracto.github.io/dibujo-tecnico/
+   La URL es una propuesta, no un sitio publicado todavía.
+
+Abrir sin publicar: descomprime la carpeta y abre index.html.
+No subas el ZIP cerrado a GitHub: sube sus archivos y carpetas.
+
+NOTA SOBRE LAS LÁMINAS
+Se conserva el contenido original de la web de Netlify que se recuperó y comparó con su portada.
+La sección de elipse emplea diagramas propios de construcción y referencias a las páginas 3–7 del PDF facilitado.
+No se integra parábola ni hipérbola.

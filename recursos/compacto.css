@@ -1,0 +1,45 @@
+/* Interfaz común: la lámina original sigue debajo del guion. */
+#tx-compact{all:initial;display:block;box-sizing:border-box;width:min(1220px,calc(100% - 26px));margin:12px auto 18px;padding:16px 18px;background:#f8fbfc;border:1px solid #cbdde3;border-top:4px solid #167d85;border-radius:14px;color:#153347;font:14px/1.45 system-ui,-apple-system,Segoe UI,sans-serif;box-shadow:0 6px 22px #122f4410;text-align:left}
+#tx-compact *{box-sizing:border-box}
+#tx-compact h2,#tx-compact p{margin:0;color:inherit}
+#tx-compact button,#tx-compact select,#tx-compact a{font:inherit;text-transform:none;white-space:normal;line-height:1.3;letter-spacing:normal}
+#tx-compact button,#tx-compact select{appearance:none;min-height:38px;cursor:pointer;border:1px solid #c3d2d8;border-radius:8px;background:white;color:#173c4e;padding:7px 11px;box-shadow:none}
+#tx-compact button:disabled{opacity:.4;cursor:not-allowed}
+#tx-compact button:focus-visible,#tx-compact a:focus-visible,#tx-compact select:focus-visible{outline:3px solid #c98c32;outline-offset:2px}
+#tx-compact .tx-row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#tx-compact .tx-brand{display:flex;align-items:center;gap:10px}
+#tx-compact .tx-logo{width:145px;max-width:40vw;height:auto;display:block}
+#tx-compact .tx-home{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:#175a68;text-decoration:none}
+#tx-compact .tx-label{font-size:11px;letter-spacing:.1em;color:#427480;font-weight:800;text-transform:uppercase}
+#tx-compact .tx-title{font-size:clamp(17px,2.6vw,24px);font-weight:800;line-height:1.25;margin:7px 0 4px}
+#tx-compact .tx-note{color:#526c79;font-size:12px}
+#tx-compact .tx-guide{padding-top:11px;border-top:1px solid #dae5e9;margin-top:10px}
+#tx-compact .tx-route{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+#tx-compact .tx-route button{font-size:12px;text-align:left;min-height:36px;padding:7px 9px;flex:1 1 126px;max-width:240px}
+#tx-compact .tx-route button[aria-current=step]{background:#183b50;color:white;border-color:#183b50}
+#tx-compact .tx-route button.tx-done{background:#e7f4ed;border-color:#b7d9c8;color:#146d54}
+#tx-compact .tx-stage{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+#tx-compact .tx-stage b{font-size:15px}
+#tx-compact .tx-micros{display:flex;gap:5px;flex-wrap:wrap;margin:7px 0 10px}
+#tx-compact .tx-micros button{min-width:38px;min-height:35px;text-align:center;padding:5px 8px;font-size:12px}
+#tx-compact .tx-micros button[aria-current=step]{background:#167d85;color:white;border-color:#167d85;font-weight:800}
+#tx-compact .tx-micros button.tx-done{border-color:#a1c7bc;background:#edf8f2}
+#tx-compact .tx-action{font-size:14px;color:#153347;font-weight:700;margin:2px 0 8px}
+#tx-compact .tx-next{background:#167d85;color:white;font-weight:750;border-color:#167d85}
+#tx-compact .tx-controls{display:flex;flex-wrap:wrap;gap:7px}
+#tx-compact .tx-progress{color:#456671;font-size:12px;white-space:nowrap}
+#tx-compact .tx-details{border:0;margin:5px 0 0;padding:0;font-size:12px}
+#tx-compact .tx-details summary{cursor:pointer;font-weight:700;color:#216976}
+#tx-compact .tx-details ol{margin:8px 0 5px;padding-left:24px}
+#tx-compact .tx-details li{margin:5px 0}
+#tx-compact .tx-details li button{font-size:12px;min-height:32px;padding:5px 9px;text-align:left}
+#tx-compact .tx-extra{font-weight:750;color:#2a6170}
+#tx-compact [hidden]{display:none!important}
+@media(max-width:600px){#tx-compact{padding:11px;margin:8px auto 14px}#tx-compact .tx-route button{max-width:none;flex-basis:45%;min-height:42px}#tx-compact .tx-logo{width:120px}#tx-compact .tx-controls button{flex:1 1 130px}#tx-compact .tx-title{font-size:19px}}
+@media print{#tx-compact{display:none!important}}
+
+#tx-compact{padding:12px 16px}#tx-compact .tx-logo{width:128px}#tx-compact .tx-title{font-size:clamp(17px,2.3vw,21px);margin:3px 0}#tx-compact .tx-guide{padding-top:8px;margin-top:7px}#tx-compact .tx-route{margin:7px 0}#tx-compact .tx-micros{margin:5px 0 6px}#tx-compact .tx-action{margin:2px 0 4px}#tx-compact .tx-details{margin-top:3px}
+
+#tx-dock{display:none}
+@media(max-width:700px){#tx-dock:not([hidden]){position:fixed;bottom:0;left:0;right:0;z-index:1000;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 12px calc(9px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #bcd4d9;color:#173c4e;font:12px/1.3 system-ui,sans-serif;box-shadow:0 -3px 15px #20374725}#tx-dock button{border:1px solid #c3d2d8;border-radius:8px;padding:9px;background:#fff;color:#173c4e;min-height:39px;font:700 13px system-ui;cursor:pointer}#tx-dock button.tx-dock-next{background:#167d85;color:#fff;border-color:#167d85}#tx-dock button:disabled{opacity:.45}body{padding-bottom:58px}}
+@media print{#tx-dock{display:none!important}}

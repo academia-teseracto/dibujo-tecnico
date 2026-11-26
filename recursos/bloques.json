@@ -1,0 +1,916 @@
+{
+ "tangencias-dilatacion-contraccion.html": [
+  [
+   [
+    2,
+    "Desplaza las rectas y biseca"
+   ],
+   [
+    4,
+    "Construye la auxiliar y halla X"
+   ],
+   [
+    5,
+    "Obtén el centro O"
+   ],
+   [
+    6,
+    "Traza la solución"
+   ]
+  ],
+  [
+   [
+    2,
+    "Desplaza las rectas y biseca"
+   ],
+   [
+    4,
+    "Construye la auxiliar y halla X"
+   ],
+   [
+    5,
+    "Obtén el centro O"
+   ],
+   [
+    6,
+    "Traza la solución"
+   ]
+  ]
+ ],
+ "afinidad-ejercicio-inferior.html": [
+  [
+   [
+    3,
+    "Fija datos y dirección"
+   ],
+   [
+    7,
+    "Halla D′ con M y A′"
+   ],
+   [
+    11,
+    "Halla C′ con N y la diagonal"
+   ],
+   [
+    15,
+    "Halla B′ con P y C′"
+   ],
+   [
+    18,
+    "Cierra, comprueba y repite"
+   ]
+  ]
+ ],
+ "afinidad-tres-construcciones.html": [
+  [
+   [
+    2,
+    "Fija eje y dirección"
+   ],
+   [
+    4,
+    "Halla B′ con paralelas"
+   ],
+   [
+    7,
+    "Halla D′ usando J"
+   ],
+   [
+    9,
+    "Halla C′ con dos paralelas"
+   ],
+   [
+    11,
+    "Cierra y comprueba"
+   ]
+  ],
+  [
+   [
+    1,
+    "Identifica eje y simetría"
+   ],
+   [
+    3,
+    "Refleja A: perpendicular y compás"
+   ],
+   [
+    5,
+    "Repite en B"
+   ],
+   [
+    9,
+    "Repite en C y D"
+   ],
+   [
+    11,
+    "Une y comprueba"
+   ]
+  ],
+  [
+   [
+    3,
+    "Halla O y O′"
+   ],
+   [
+    7,
+    "Halla el eje y la dirección"
+   ],
+   [
+    11,
+    "Construye A′ con paralelas"
+   ],
+   [
+    15,
+    "Repite en B"
+   ],
+   [
+    19,
+    "Repite en C"
+   ],
+   [
+    21,
+    "Une y comprueba"
+   ]
+  ]
+ ],
+ "apolonio-ccp-dilatacion.html": [
+  [
+   [
+    4,
+    "Fija la recta de centros C₁T"
+   ],
+   [
+    8,
+    "Transporta R₂ y une A–C₂"
+   ],
+   [
+    12,
+    "Construye la mediatriz de A–C₂"
+   ],
+   [
+    14,
+    "Cruza en O y dibuja la solución"
+   ],
+   [
+    19,
+    "Marca S y verifica ambas tangencias"
+   ]
+  ]
+ ],
+ "apolonio-ccp-potencia.html": [
+  [
+   [
+    3,
+    "Localiza datos y traza O₁T"
+   ],
+   [
+    7,
+    "Construye la auxiliar y su eje radical"
+   ],
+   [
+    9,
+    "Traza tangente en T y localiza CR"
+   ],
+   [
+    11,
+    "Traslada CR–T y obtiene Q₁ y Q₂"
+   ],
+   [
+    15,
+    "Halla S₁ y S₂ y dibuja las soluciones"
+   ],
+   [
+    17,
+    "Comprueba y practica"
+   ]
+  ]
+ ],
+ "apolonio-cpp.html": [
+  [
+   [
+    3,
+    "Localiza datos y rectas de centros"
+   ],
+   [
+    6,
+    "Traza la mediatriz de AB"
+   ],
+   [
+    8,
+    "Cruza en C y dibuja la solución"
+   ],
+   [
+    9,
+    "Comprueba"
+   ]
+  ],
+  [
+   [
+    4,
+    "Fija inversión con centro A"
+   ],
+   [
+    12,
+    "Invierte los extremos D y E"
+   ],
+   [
+    17,
+    "Construye la circunferencia inversa"
+   ],
+   [
+    24,
+    "Traza las tangentes desde B y halla W₁/W₂"
+   ],
+   [
+    32,
+    "Mediatrices → C₁ → solución exterior"
+   ],
+   [
+    37,
+    "Repite con W₂ → solución interior"
+   ],
+   [
+    39,
+    "Comprueba y practica"
+   ]
+  ],
+  [
+   [
+    4,
+    "Fija inversión con centro A"
+   ],
+   [
+    12,
+    "Invierte los extremos D y E"
+   ],
+   [
+    17,
+    "Construye la circunferencia inversa"
+   ],
+   [
+    24,
+    "Traza las tangentes desde B y halla W₁/W₂"
+   ],
+   [
+    32,
+    "Mediatrices → C₁ → solución exterior"
+   ],
+   [
+    37,
+    "Repite con W₂ → solución interior"
+   ],
+   [
+    39,
+    "Comprueba y practica"
+   ]
+  ]
+ ],
+ "dilatacion-lugar-de-centros.html": [
+  [
+   [
+    3,
+    "Identifica datos y recta de centros"
+   ],
+   [
+    7,
+    "Transporta el radio pequeño y une Q–C₂"
+   ],
+   [
+    11,
+    "Construye la mediatriz de Q–C₂"
+   ],
+   [
+    15,
+    "Cruza en O y dibuja la solución"
+   ],
+   [
+    19,
+    "Halla S y comprueba las tangencias"
+   ]
+  ]
+ ],
+ "homologia-abcd.html": [
+  [
+   [
+    2,
+    "Identifica centro, eje y límite"
+   ],
+   [
+    6,
+    "Construye la recta homóloga de CD"
+   ],
+   [
+    10,
+    "Cruza los rayos OC y OD: C′ y D′"
+   ],
+   [
+    14,
+    "Usa BC y el eje para hallar B′"
+   ],
+   [
+    18,
+    "Usa AB y el eje para hallar A′"
+   ],
+   [
+    21,
+    "Cierra, practica y comprueba"
+   ]
+  ]
+ ],
+ "homologia-cuatro-ejercicios-serie-a.html": [
+  [
+   [
+    4,
+    "Recupera RL a partir de RL′"
+   ],
+   [
+    7,
+    "Traza los rayos OB, OC y OD"
+   ],
+   [
+    10,
+    "Prolonga AB y halla B′"
+   ],
+   [
+    13,
+    "Prolonga AD y halla D′"
+   ],
+   [
+    16,
+    "Halla C′ y cierra"
+   ]
+  ],
+  [
+   [
+    4,
+    "Fija RL y proyecta B, C y D"
+   ],
+   [
+    7,
+    "Prolonga AB y halla B′"
+   ],
+   [
+    10,
+    "Prolonga AD y halla D′"
+   ],
+   [
+    13,
+    "Halla C′ y cierra"
+   ]
+  ],
+  [
+   [
+    5,
+    "Recupera el centro O"
+   ],
+   [
+    7,
+    "Proyecta C y D desde O"
+   ],
+   [
+    9,
+    "Usa AC y el eje: C′"
+   ],
+   [
+    12,
+    "Usa AD y el eje: D′; cierra"
+   ]
+  ],
+  [
+   [
+    4,
+    "Fija dos rectas homólogas por Q"
+   ],
+   [
+    8,
+    "Construye ambas rectas límite"
+   ],
+   [
+    12,
+    "Usa R y la dirección OS: P′"
+   ],
+   [
+    13,
+    "Comprueba"
+   ]
+  ]
+ ],
+ "homologia-cuatro-ejercicios-serie-b.html": [
+  [
+   [
+    1,
+    "Identifica los datos"
+   ],
+   [
+    4,
+    "Halla A′ con el punto fijo T₁"
+   ],
+   [
+    7,
+    "Repite con B′"
+   ],
+   [
+    8,
+    "Cierra y comprueba"
+   ]
+  ],
+  [
+   [
+    4,
+    "Recupera centro y eje"
+   ],
+   [
+    8,
+    "Construye el isósceles homólogo"
+   ],
+   [
+    11,
+    "Recupera C y cierra"
+   ],
+   [
+    14,
+    "Traza la primera recta límite"
+   ],
+   [
+    17,
+    "Traza la segunda y comprueba"
+   ]
+  ],
+  [
+   [
+    6,
+    "Construye el punto auxiliar Q′"
+   ],
+   [
+    9,
+    "Halla C′ con U"
+   ],
+   [
+    11,
+    "Halla D′ con V"
+   ],
+   [
+    15,
+    "Halla B′ con W y cierra"
+   ]
+  ],
+  [
+   [
+    4,
+    "Recupera centro y eje"
+   ],
+   [
+    7,
+    "Halla D′ con U"
+   ],
+   [
+    10,
+    "Halla E′ con V"
+   ],
+   [
+    11,
+    "Cierra y verifica"
+   ]
+  ]
+ ],
+ "homologia-ejercicio-7.html": [
+  [
+   [
+    4,
+    "Fija centro, eje y vértices especiales"
+   ],
+   [
+    9,
+    "Usa M y la paralela: D′"
+   ],
+   [
+    15,
+    "Usa N y la paralela: C′"
+   ],
+   [
+    18,
+    "Une y completa lados hacia el infinito"
+   ],
+   [
+    20,
+    "Comprueba y practica"
+   ]
+  ]
+ ],
+ "homologia-ejercicio-9.html": [
+  [
+   [
+    7,
+    "Encuentra el eje a partir de las rectas límite"
+   ],
+   [
+    11,
+    "Construye la recta homóloga de AD"
+   ],
+   [
+    15,
+    "Cruza VA y VD: A′ y D′"
+   ],
+   [
+    19,
+    "Construye la recta homóloga de BC"
+   ],
+   [
+    23,
+    "Cruza VB y VC: B′ y C′"
+   ],
+   [
+    29,
+    "Une y comprueba"
+   ]
+  ]
+ ],
+ "inversion-cinco.html": [
+  [
+   [
+    3,
+    "Fija inversión y eje OB′"
+   ],
+   [
+    7,
+    "Mediatriz de AA′"
+   ],
+   [
+    11,
+    "Mediatriz de AB′"
+   ],
+   [
+    15,
+    "Cruza en K, traza auxiliar y halla B"
+   ]
+  ],
+  [
+   [
+    3,
+    "Fija inversión negativa y eje OB"
+   ],
+   [
+    7,
+    "Mediatriz de AA′"
+   ],
+   [
+    11,
+    "Mediatriz de AB"
+   ],
+   [
+    15,
+    "Cruza en K, traza auxiliar y halla B′"
+   ]
+  ],
+  [
+   [
+    4,
+    "Elige P y Q de la circunferencia"
+   ],
+   [
+    9,
+    "Eje OP y mediatriz AA′"
+   ],
+   [
+    16,
+    "Mediatriz AP, auxiliar y P′"
+   ],
+   [
+    28,
+    "Repite el mismo proceso para Q′"
+   ],
+   [
+    30,
+    "Une P′Q′: recta inversa"
+   ]
+  ],
+  [
+   [
+    8,
+    "Construye el pie perpendicular P"
+   ],
+   [
+    13,
+    "Eje OP y mediatriz AA′"
+   ],
+   [
+    20,
+    "Mediatriz AP, auxiliar y P′"
+   ],
+   [
+    26,
+    "Halla el centro M del diámetro OP′"
+   ],
+   [
+    28,
+    "Traza el círculo inverso y comprueba"
+   ]
+  ],
+  [
+   [
+    4,
+    "Fija el diámetro PQ que pasa por O"
+   ],
+   [
+    9,
+    "Eje OP y mediatriz AA′"
+   ],
+   [
+    16,
+    "Mediatriz AP, auxiliar y P′"
+   ],
+   [
+    28,
+    "Repite para Q′"
+   ],
+   [
+    34,
+    "Halla el centro del diámetro P′Q′"
+   ],
+   [
+    36,
+    "Traza la circunferencia y comprueba"
+   ]
+  ]
+ ],
+ "inversion-ejercicio-08.html": [
+  [
+   [
+    4,
+    "Fija inversión y centro O"
+   ],
+   [
+    6,
+    "Une OT y localiza T′"
+   ],
+   [
+    10,
+    "Cruza OD con la perpendicular a c′: D′"
+   ],
+   [
+    14,
+    "Traza d′ y comprueba"
+   ]
+  ]
+ ],
+ "inversion-ejercicio-09.html": [
+  [
+   [
+    6,
+    "Fija círculo de inversión y comprueba arco exterior"
+   ],
+   [
+    11,
+    "Perpendicular por A → B′ y C′"
+   ],
+   [
+    14,
+    "Segmento exterior y centro D"
+   ],
+   [
+    19,
+    "Invierte P y traza el arco C′A"
+   ],
+   [
+    22,
+    "Construye el centro E y arco B′A"
+   ],
+   [
+    25,
+    "Transforma BC y verifica"
+   ]
+  ]
+ ],
+ "equivalencias/ejercicio-1-trapezoide.html": [
+  [
+   [
+    3,
+    "Conserva BD y localiza O"
+   ],
+   [
+    6,
+    "Perpendicular por O → A′ sobre r"
+   ],
+   [
+    9,
+    "Paralelas por A y C → altura PQ"
+   ],
+   [
+    11,
+    "Transporta PA′ desde Q → C′"
+   ],
+   [
+    14,
+    "Une y comprueba las áreas"
+   ]
+  ]
+ ],
+ "equivalencias/ejercicio-2-triangulo.html": [
+  [
+   [
+    3,
+    "Fija A′ y la diagonal AC"
+   ],
+   [
+    5,
+    "Paralela por B → B′ sobre R"
+   ],
+   [
+    7,
+    "Paralela por D → C′ sobre R"
+   ],
+   [
+    11,
+    "Cierra, comprueba y repite"
+   ]
+  ]
+ ],
+ "geometria-plana/01_cuadrado_inscrito.html": [
+  [
+   [
+    4,
+    "Fija triángulo y punto de prueba P"
+   ],
+   [
+    7,
+    "Construye el cuadrado auxiliar"
+   ],
+   [
+    9,
+    "Amplía el cuadrado por homotecia"
+   ],
+   [
+    12,
+    "Baja perpendiculares y cierra"
+   ],
+   [
+    13,
+    "Comprueba lados, ángulos y apoyos"
+   ]
+  ]
+ ],
+ "geometria-plana/02_hexagono_regular.html": [
+  [
+   [
+    3,
+    "Elige A₀ y paralela a s"
+   ],
+   [
+    6,
+    "Construye la dirección de 60° y B₀"
+   ],
+   [
+    9,
+    "Copia el lado y construye C₀D₀"
+   ],
+   [
+    13,
+    "Traslada a s y recupera A y B"
+   ],
+   [
+    16,
+    "Completa E y F y cierra"
+   ],
+   [
+    17,
+    "Comprueba"
+   ]
+  ],
+  [
+   [
+    3,
+    "Elige A₀ y paralela a s"
+   ],
+   [
+    6,
+    "Construye la dirección de 60° y B₀"
+   ],
+   [
+    9,
+    "Copia el lado y construye C₀D₀"
+   ],
+   [
+    13,
+    "Traslada a s y recupera A y B"
+   ],
+   [
+    16,
+    "Completa E y F y cierra"
+   ],
+   [
+    17,
+    "Comprueba"
+   ]
+  ]
+ ],
+ "inversion-cuatro/index.html": [
+  [
+   [
+    4,
+    "Fija los puntos dobles A y C"
+   ],
+   [
+    11,
+    "Invierte B: diámetro, corte y perpendicular"
+   ],
+   [
+    16,
+    "Arco AB: mediatriz y centro KAB"
+   ],
+   [
+    21,
+    "Repite para arco BC"
+   ],
+   [
+    26,
+    "Repite para arco AC"
+   ],
+   [
+    28,
+    "Comprueba"
+   ]
+  ],
+  [
+   [
+    2,
+    "Fija los datos de inversión"
+   ],
+   [
+    16,
+    "Invierte A y B: diámetro, corte, perpendicular"
+   ],
+   [
+    30,
+    "Repite el procedimiento en C y D"
+   ],
+   [
+    40,
+    "Arcos AB y BC: tangencia y mediatriz"
+   ],
+   [
+    50,
+    "Repite los arcos CD y DA"
+   ],
+   [
+    52,
+    "Comprueba"
+   ]
+  ],
+  [
+   [
+    3,
+    "Fija inversión negativa y A′"
+   ],
+   [
+    9,
+    "Invierte B por paralelas"
+   ],
+   [
+    15,
+    "Repite en C"
+   ],
+   [
+    23,
+    "Arco A′B′: dos mediatrices y centro"
+   ],
+   [
+    31,
+    "Repite para arco B′C′"
+   ],
+   [
+    39,
+    "Repite para arco C′A′"
+   ],
+   [
+    41,
+    "Comprueba"
+   ]
+  ],
+  [
+   [
+    3,
+    "Fija círculo y arco BC"
+   ],
+   [
+    10,
+    "Invierte A: diámetro, corte y perpendicular"
+   ],
+   [
+    24,
+    "Repite para B y C"
+   ],
+   [
+    32,
+    "Arco A′C′: dos mediatrices"
+   ],
+   [
+    40,
+    "Repite para arco A′B′"
+   ],
+   [
+    44,
+    "Traza el arco BC inverso y comprueba"
+   ]
+  ]
+ ]
+}
