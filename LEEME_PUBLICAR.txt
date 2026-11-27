@@ -1,5 +1,13 @@
 ACADEMIA TESERACTO · LABORATORIO DE DIBUJO TÉCNICO II
-Edición 4.0 · Atajos geométricos y ejecución con instrumentos · 26/11/2026
+Edición 4.1 · Diferenciación visual de instrumentos · 27/11/2026
+
+NOVEDAD DE 4.1
+- Instrumentos de color morado, con cuerpo reconocible y un nombre explícito.
+- Compás con cabeza, articulación, patas, punta seca y mina; regla graduada,
+  escuadra, cartabón y transportador diferenciados de los trazos.
+- Opción de ocultar la representación del instrumento sin ocultar la geometría
+  en atajos y elipse. Las fotografías de las láminas originales no se alteran.
+- Procedimientos, datos, ejercicios, resultados y verificaciones de 4.0 conservados.
 
 QUÉ CONTIENE
 - 24 accesos de temario: 20 tutoriales originales (39 casos, 790 etapas),

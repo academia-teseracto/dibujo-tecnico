@@ -14,7 +14,25 @@ simetria:{name:'REFLEJA (P,r)',steps:['Con escuadra y cartabón, traza por P la 
 };
 const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 function detect(s,tool=''){let t=norm(s),u=norm(tool),out=[];const add=k=>{if(!out.includes(k))out.push(k)};if(/refleja|simetrico.*respecto|reflejo|simetria axial/.test(t))add('simetria');if(/divide.*partes|tales|marcas.*consecutivas|reparto/.test(t))add('thales');if(/mediatriz|punto medio.*arcos|arcos.*punto medio/.test(t))add('mediatriz');if(/bisectriz|biseca.*angulo/.test(t))add('bisectriz');if(/perpendicular|90°|angulo recto/.test(t)&&!out.includes('mediatriz'))add('perpendicular');if(/paralela|paralelismo/.test(t))add('paralela');if(/transporta|traslada|transfiere|copia.*(radio|distancia|longitud|medida|abertura)|lleva.*compas|marca.*abertura/.test(t))add('traslado');if(/circunferencia|circulo|arcos?|punta seca|compas/.test(t+' '+u)&&!out.includes('mediatriz')&&!out.includes('bisectriz')&&!out.includes('traslado'))add('compas');if(/transportador|angulo.*(60|30|45)°/.test(t+' '+u))add('angulo');if(/une |prolonga|regla|segmento|recta/.test(t+' '+u)&&!out.some(k=>['recta','perpendicular','paralela','mediatriz','bisectriz','simetria','thales','angulo'].includes(k)))add('recta');return out}
-const svg=(r)=>'<svg viewBox="0 0 240 125" role="img" aria-label="'+r.name+'" class="tx-toolsvg"><g font-family="system-ui,sans-serif" font-size="11" fill="#173d4c">'+r.svg+'</g></svg>';
+function cardArt(r){
+ if(!window.TXInstrument)return r.svg;
+ const H=TXInstrument;
+ if(r===R.compas)return '<circle cx="99" cy="75" r="40" fill="none" stroke="#167c8d" stroke-dasharray="4 3"/><path d="M99 75 H139" stroke="#a16d21" stroke-dasharray="4 3"/>'+H.compass([99,75],[139,75],.9,{hinge:[119,35]})+'<text x="87" y="94">O</text><text x="144" y="94">mina</text><text x="6" y="111">punta seca: O</text>';
+ if(r===R.traslado)return '<path d="M17 86 H220" stroke="#408592"/><path d="M30 62 H82" stroke="#ae7a28"/><path d="M187 69 Q197 87 187 104" stroke="#b1711e" fill="none" stroke-width="2"/>'+H.compass([30,62],[82,62],.68,{hinge:[56,26]})+H.compass([135,86],[187,86],.68,{hinge:[161,50]})+'<text x="26" y="80">A</text><text x="80" y="80">B</text><text x="131" y="103">C</text><text x="183" y="117">corte</text><path d="M91 43 H124 m-6,-5 6,5 -6,5" stroke="#a16d21" fill="none"/>';
+ // Explicit visual treatment of instrument silhouettes, leaving geometric lines and arcs untouched.
+ let art=r.svg;
+ if(r===R.recta)return '<path d="M24 87 L206 35" stroke="#297989" stroke-width="2"/>'+H.ruler([20,87],[206,34],.9,{width:22})+'<circle cx="62" cy="75.9" r="4" fill="#162d3b"/><circle cx="170" cy="45.3" r="4" fill="#162d3b"/><text x="55" y="65">A</text><text x="171" y="34">B</text>';
+ if(r===R.paralela||r===R.perpendicular){
+  let i=0;art=art.replace(/<polygon points="([^"]+)"[^>]*\/>/g,(_,str)=>{const p=str.split(' ').map(x=>x.split(',').map(Number));return H.triangle(...p,.63,(r===R.paralela?++i===3:++i===2)?'CARTABÓN':'ESCUADRA')});
+ }
+ if(r===R.angulo){
+  art=art.replace('fill="#dbecf0" stroke="#237789"','fill="#eac4e1" fill-opacity=".45" stroke="#68114b" stroke-width="1.8"');
+  let ticks='';for(let a=0;a<=180;a+=10){let ang=a*Math.PI/180,rad=a%30===0?76:81;ticks+='<line x1="'+(121+84*Math.cos(ang))+'" y1="'+(96-84*Math.sin(ang))+'" x2="'+(121+rad*Math.cos(ang))+'" y2="'+(96-rad*Math.sin(ang))+'" stroke="#9b176b" stroke-width="1.2"/>'}
+  art+=ticks+H.label([121,48],'TRANSPORTADOR',.8);
+ }
+ return art
+}
+const svg=(r)=>'<svg viewBox="0 0 240 125" role="img" aria-label="'+r.name+'" class="tx-toolsvg"><g font-family="system-ui,sans-serif" font-size="11" fill="#173d4c">'+cardArt(r)+'</g></svg>';
 function render(container,keys){container.replaceChildren(...keys.map(k=>{let r=R[k];let el=document.createElement('details');el.className='tx-technique';el.open=true;let h=document.createElement('summary');h.textContent=r.name;el.append(h);let d=document.createElement('div');d.className='tx-tech-grid';d.innerHTML=svg(r);let ol=document.createElement('ol');r.steps.forEach(s=>{let li=document.createElement('li');li.textContent=s;ol.append(li)});d.append(ol);el.append(d);let p=document.createElement('p');p.className='tx-tech-check';p.textContent='Comprueba: '+r.check;el.append(p);return el}));container.hidden=!keys.length}
 window.TXTools={R,detect,render,svg};
 })();

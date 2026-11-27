@@ -16,7 +16,7 @@ header a{color:#dae7f2;text-decoration:none;font-size:13px;border:1px solid #fff
 .guide-controls{padding:16px 19px 19px;border-top:1px solid var(--line);background:#fbfcfe}.progress-head{display:flex;justify-content:space-between;color:#577085;font-size:12px;margin-bottom:10px;font-weight:650}.bar{height:7px;background:#dfebf2;border-radius:10px;overflow:hidden;margin-bottom:17px}.bar>div{height:100%;background:linear-gradient(90deg,#177fbd,#12a875);border-radius:10px;transition:width .25s}.btn-row{display:flex;gap:9px}.btn{border:1px solid #ccdce6;border-radius:12px;background:white;color:#194461;cursor:pointer;padding:12px 13px;font-weight:750;font-size:13px;flex:1}.btn:disabled{opacity:.37;cursor:default}.btn.primary{background:#0d3556;border-color:#0d3556;color:white;flex:1.35}.btn:hover:not(:disabled){filter:brightness(.96)}.reset{margin:12px auto 0;display:block;background:transparent;border:0;color:#47708a;font-size:12px;text-decoration:underline;cursor:pointer}.variantbar{display:flex;align-items:center;gap:10px;padding:0 0 10px;flex-wrap:wrap}.variantbar label{font-size:13px;font-weight:750}.variantbar select{border:1px solid #c7d8e6;border-radius:10px;background:white;color:#24445d;padding:9px 10px;font-weight:650;max-width:250px}
 .bottom{max-width:1530px;margin:0 auto 38px;padding:0 clamp(13px,2.3vw,35px)}.bottom article{background:#fff;border:1px solid var(--line);border-radius:17px;padding:18px 24px;font-size:14px;color:#425b70;line-height:1.6}.bottom h3{color:#263b51;margin:0 0 8px;font-size:16px}.bottom p{margin:5px 0}
 @media(max-width:850px){.shell{grid-template-columns:1fr}.stage{aspect-ratio:1.32/1;max-height:none;min-height:200px}.guide-body{min-height:initial;padding:20px}.viewer-head{padding:11px}.hero{padding-top:19px}.hero h1{font-size:26px}.guide h2{font-size:23px}.desc p{margin-bottom:10px}}@media(max-width:450px){.stage{aspect-ratio:1.05/1;min-height:270px}.stage-wrap{padding:4px}.pointLabel{font-size:16px}.guide-body{padding:17px}.btn{font-size:13px;padding:12px 8px}.captionline{font-size:11px;gap:10px}}
-</style><link rel="stylesheet" href="../../recursos/compacto.css"></head>
+</style><link rel="stylesheet" href="../../recursos/compacto.css"><script src="../../recursos/herramientas-svg.js"></script></head>
 <body><header><div class="brand"><span class="emblem">◇</span><span>ACADEMIA TESERACTO · MAER</span></div><a href="index.html">← Ejercicios</a></header>
 <div class="hero"><div class="kicker">DIBUJO TÉCNICO II · SELECTIVIDAD · CONSTRUCCIÓN GUIADA</div><h1>02 · Hexágono regular con tres condiciones</h1><p>Aprende sobre la figura original, un trazo cada vez. Los botones muestran cómo construirla con instrumentos reales, sin sustituirlos por operaciones.</p></div>
 <div class="shell"><section class="viewer"><div class="viewer-head"><strong>Tu lámina de construcción</strong><div class="toggle"><button type="button" id="btnPhoto" aria-pressed="true">Fotografía original</button><button type="button" id="btnClean" aria-pressed="false">Calco limpio</button></div></div>
@@ -47,7 +47,7 @@ function render(){
   content+=`<g class="step-layer" opacity="${opa}">${st.draw||''}</g>`;
  });
  el('layers').innerHTML=content;
- el('tools').innerHTML=step.tool||'';
+ el('tools').innerHTML=step.tool||'';TXInstrument.planeTools(el('tools'));
  el('photolayer').style.display=photo?'':'none';
  el('source').style.display=photo?'none':'';
  el('btnPhoto').setAttribute('aria-pressed',String(photo));

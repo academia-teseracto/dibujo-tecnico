@@ -17,7 +17,7 @@ header{background:linear-gradient(115deg,#0c1c31,#183451);color:white;padding:22
 @media(max-width:480px){.lessons{grid-template-columns:1fr 1fr}.lesson span{font-size:.76rem}.lesson b{width:25px;height:25px}.endnote{gap:7px;font-size:.75rem}.canvasbar{padding:10px}.buttons .action{padding:11px 8px}}
 @media print{header,.lessons,.info,.endnote,.controls,.foot{display:none!important}.shell{padding:0}.workspace{display:block}.maincard{border:0;box-shadow:none}.drawing-wrap{padding:0}#drawing{max-height:95vh}}
 </style>
-<link rel="stylesheet" href="../recursos/compacto.css"></head>
+<link rel="stylesheet" href="../recursos/compacto.css"><script src="../recursos/herramientas-svg.js"></script></head>
 <body>
 <header><div class="brand"><div class="mark" aria-hidden="true">T</div><div><div class="smallcaps">Academia Teseracto · Método MAER</div><h1>Inversión geométrica — 5 ejercicios</h1></div></div><p class="sub">Dibujo Técnico II · Construcción real con regla y compás · Paso a paso sobre la ficha original</p></header>
 <main class="shell">
@@ -45,8 +45,8 @@ function circ(o,r,c=col.arc,w=2,dash=''){return `<circle cx="${fix(o.x)}" cy="${
 function pt(o,name,c=col.point,dx=8,dy=-8){return `<circle cx="${fix(o.x)}" cy="${fix(o.y)}" r="3.4" fill="${c}" class="pointmark"/><text x="${fix(o.x+dx)}" y="${fix(o.y+dy)}" fill="${c}" class="annotation">${name}</text>`}
 function arcSlice(o,r,target,angleDeg=19,c=col.arc){let a=Math.atan2(target.y-o.y,target.x-o.x),e=angleDeg*Math.PI/180;let a0=a-e,a1=a+e;let x0=o.x+r*Math.cos(a0),y0=o.y+r*Math.sin(a0),x1=o.x+r*Math.cos(a1),y1=o.y+r*Math.sin(a1);return `<path d="M ${fix(x0)} ${fix(y0)} A ${fix(r)} ${fix(r)} 0 0 1 ${fix(x1)} ${fix(y1)}" fill="none" stroke="${c}" stroke-width="2.4" stroke-linecap="round"/>`}
 function arcPair(o,r,j1,j2){return arcSlice(o,r,j1)+arcSlice(o,r,j2)}
-function ruler(a,b){let v=unit(sub(b,a)),n=perp(v);let A=add(a,mul(n,6)),B=add(b,mul(n,6)),C=sub(b,mul(n,6)),D=sub(a,mul(n,6));let pp=[A,B,C,D].map(q=>`${fix(q.x)},${fix(q.y)}`).join(' ');return `<g class="tool-ghost"><polygon points="${pp}" fill="#1d8fca" fill-opacity=".18" stroke="#007fac" stroke-dasharray="4 4" stroke-width=".9"/>${seg(a,b,'#1b86b1',.9,'3 5')}</g>`}
-function compass(o,tip){let v=sub(tip,o);let r=len(v);if(r<1)return '';let axis=unit(v),nn=perp(axis),h=add(o,mul(nn,-13));let s=add(h,mul(axis,r*.18)),q=add(h,mul(axis,r*.86));return `<g class="tool-ghost">${seg(o,tip,'#dc8613',1.3,'5 5')}<path d="M ${fix(o.x)} ${fix(o.y)} L ${fix(s.x)} ${fix(s.y)} L ${fix(h.x)} ${fix(h.y)} L ${fix(q.x)} ${fix(q.y)}" fill="none" stroke="#ba7111" stroke-width="2.2" stroke-linecap="round"/><circle cx="${fix(o.x)}" cy="${fix(o.y)}" r="3.4" fill="#fbb246"/><circle cx="${fix(tip.x)}" cy="${fix(tip.y)}" r="2.9" fill="#d97706"/></g>`}
+function ruler(a,b){return TXInstrument.ruler(a,b,1.05,{centered:true}).replace('class="tx-instrument-shape"','class="tx-instrument-shape tool-ghost"')}
+function compass(o,tip){return TXInstrument.compass(o,tip,1.05).replace('class="tx-instrument-shape"','class="tx-instrument-shape tool-ghost"')}
 function circleThrough(a,b,c){let u=sub(b,a),v=sub(c,a),D=2*(u.x*v.y-u.y*v.x);if(Math.abs(D)<1e-6)throw Error('Puntos casi alineados');let u2=dot(u,u),v2=dot(v,v);let C=P(a.x+(u2*v.y-v2*u.y)/D,a.y+(v2*u.x-u2*v.x)/D);return {o:C,r:dist(C,a)};}
 function recPoint(O,A,Ap,X){let cc=circleThrough(A,Ap,X);let vo=sub(X,O);let power=dot(sub(O,cc.o),sub(O,cc.o))-cc.r*cc.r;return {C:cc.o,r:cc.r,Y:add(O,mul(vo,power/dot(vo,vo))),power};}
 function bisectorGeom(a,b,ratio=.7){let d=sub(b,a),m=mid(a,b),n=perp(unit(d)),r=ratio*len(d),height=Math.sqrt(r*r-len(d)*len(d)/4),j1=add(m,mul(n,height)),j2=sub(m,mul(n,height));return {r,j1,j2,m,n};}

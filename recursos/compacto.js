@@ -37,6 +37,7 @@ if(!tangencia){placeholder=document.createComment('Posición original de la lám
 for(let e of source)if(!/(modal|dialog|overlay|lightbox)/i.test(e.id+' '+e.className)&&e.tagName!=='DIALOG')e.classList.add('tx-origin');
 let guided=true,lastC=-1,lastI=-1;
 const select=$('tx-case');cases.forEach((c,i)=>{let o=document.createElement('option');o.value=i;o.textContent=c.title;select.append(o)});$('tx-casewrap').hidden=cases.length===1;
+const legendNote=document.createElement('p');legendNote.className='tx-instrument-legend';legendNote.innerHTML='<b>▰</b> Los instrumentos con cuerpo y nombre (morado) son ayudas de colocación: no se dibujan.';if($('tx-canvas'))$('tx-canvas').before(legendNote);
 function mode(v){guided=v;document.body.classList.toggle('tx-guided',v);$('tx-guide').hidden=!v;$('tx-guidehead').hidden=!v;$('tx-mode').textContent=v?'Ver tutorial original':'Volver a guía de ejecución';if(!tangencia){if(v)$('tx-canvas').append(card);else placeholder.after(card)};if(v)refresh(true);requestAnimationFrame(()=>window.dispatchEvent(new Event('resize')))}
 $('tx-mode').onclick=()=>mode(!guided);
 function jump(c,i){bridge.set(c,i);refresh(true)}

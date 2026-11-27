@@ -29,7 +29,7 @@ header{display:flex;justify-content:space-between;align-items:flex-start;gap:18p
 @media(prefers-reduced-motion:reduce){#bar{transition:none}}
 @media print{body{color:black;background:white}.wrap{padding:0}header,.guidepane,.toolsbar,.after,.legend{display:none!important}.main{display:block}.card{border:0}#drawing{max-height:none;width:100%;height:auto}.cur-past{opacity:.3}}
 </style>
-<link rel="stylesheet" href="../recursos/compacto.css"></head>
+<link rel="stylesheet" href="../recursos/compacto.css"><script src="../recursos/herramientas-svg.js"></script></head>
 <body>
 <div class="wrap">
 <header><div><div class="eyebrow">Academia Teseracto · Método MAER</div><h1>Ejercicio 9 · Inversión geométrica</h1><p>Dibujo Técnico II · Selectividad · Construcción con regla y compás, sin cálculos</p></div><div class="topbadge">A es punto doble · O es centro</div></header>
@@ -93,8 +93,8 @@ const arcp=(x,y,r,a,b,cl='guide',extra='')=>{let rad=t=>t*Math.PI/180;let xx=t=>
 const dot=(x,y,color='#e49431',r=5)=>`<circle cx="${N(x)}" cy="${N(y)}" r="${r}" fill="${color}" class="dot"/>`;
 const tag=(x,y,str,color='#1d6e98',anchor='start')=>`<text x="${N(x)}" y="${N(y)}" text-anchor="${anchor}" fill="${color}" class="svg-ink">${str}</text>`;
 const rightangle=(x,y,size=14,color='#b78339')=>`<path d="M${N(x-size)} ${N(y)} L${N(x-size)} ${N(y-size)} L${N(x)} ${N(y-size)}" stroke="${color}" stroke-width="2.8" fill="none"/>`;
-const compass=(cx,cy,tx,ty)=>{const vx=tx-cx,vy=ty-cy,len=Math.hypot(vx,vy),mx=(cx+tx)/2,my=(cy+ty)/2,offset=46,px=-vy/len,py=vx/len,H={x:mx+px*offset,y:my+py*offset};return `<g class="instrument-wrap"><path d="M${N(cx)} ${N(cy)}L${N(H.x)} ${N(H.y)} L${N(tx)} ${N(ty)}" class="instrument"/><path d="M${N(cx)} ${N(cy)}L${N(tx)} ${N(ty)}" class="instrument-accent" stroke-dasharray="5 7"/><circle cx="${N(H.x)}" cy="${N(H.y)}" r="6" fill="#4e6b87"/><circle cx="${N(cx)}" cy="${N(cy)}" r="4.5" fill="#ed963b"/></g>`};
-const setSquare=(x,y,rot=0)=>`<g class="instrument-wrap" transform="translate(${N(x)} ${N(y)}) rotate(${rot})"><path d="M0 0L105 0L0 -105Z" fill="#9dd7ef33" stroke="#547f9d" stroke-width="3"/><path d="M18 -18 L52 -18 L18 -52Z" fill="#fffdfa" stroke="#7ba2be" stroke-width="2"/></g>`;
+const compass=(cx,cy,tx,ty)=>TXInstrument.compass([cx,cy],[tx,ty],1.4).replace('class="tx-instrument-shape"','class="instrument-wrap"');
+const setSquare=(x,y,rot=0)=>TXInstrument.triangle([0,0],[105,0],[0,-105],1.2).replace('class="tx-instrument-shape"',`class="instrument-wrap" transform="translate(${N(x)} ${N(y)}) rotate(${rot})"`);
 // Each function adds one physical action. Completed result lines remain prominent;
 // auxiliary construction lines are deliberately shown faintly after their step.
 const commands=[

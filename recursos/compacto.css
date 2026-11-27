@@ -65,3 +65,6 @@ body.tx-guided>.tx-origin{display:none!important}
  #tx-compact .tx-native svg{max-height:420px}
 }
 @media(min-width:761px){body.tx-guided #tx-compact .tx-dock{display:flex;align-items:center;gap:7px;position:fixed;right:14px;bottom:12px;padding:7px;background:#fff;border:1px solid #bcd5da;border-radius:12px;box-shadow:0 4px 15px #14354820;z-index:999}body.tx-guided #tx-compact .tx-dock button{min-height:38px}}
+
+/* Instrumentos de apoyo, diferenciados de la geometría. */
+.tx-instrument-legend{color:#68114b!important;font-weight:800;display:inline-flex!important;align-items:center;gap:5px}.tx-instrument-legend b{display:inline-block;padding:0 5px;border:1.5px solid #9b176b;border-radius:4px;background:#f6e0f0;color:#9b176b}.tx-instrument-shape{pointer-events:none}.tx-instrument-shape text{paint-order:stroke!important;stroke-linejoin:round}

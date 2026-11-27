@@ -4,13 +4,13 @@ function shape(s,sc){let cl=s.cls,k=esc(s.label||'');if(s.type==='line')return '
 function box(sh){let coords=sh.flatMap(s=>s.type==='circle'?[[s.p[0][0]-s.p[1],s.p[0][1]-s.p[1]],[s.p[0][0]+s.p[1],s.p[0][1]+s.p[1]]]:s.type==='point'?[s.p]:s.p);let xx=coords.map(p=>p[0]),yy=coords.map(p=>p[1]),minX=Math.min(...xx),minY=Math.min(...yy),w=Math.max(...xx)-minX,h=Math.max(...yy)-minY,margin=Math.max(w,h)*.11;return [minX-margin,minY-margin,w+2*margin,h+2*margin]}
 const a=(p,q)=>p.map((v,j)=>v+q[j]),m=(p,k)=>p.map(v=>v*k),s=(p,q)=>a(p,m(q,-1)),norm=p=>Math.hypot(...p),u=p=>m(p,1/norm(p)),rot=p=>[-p[1],p[0]];
 function circlefit(p,q,r){let x=s(q,p),y=s(r,p),den=2*(x[0]*y[1]-x[1]*y[0]);if(Math.abs(den)<1e-8)return null;let x2=norm(x)**2,y2=norm(y)**2;return a(p,[(x2*y[1]-y2*x[1])/den,(x[0]*y2-y[0]*x2)/den])}
-function ghost(st,sc){let sh=st.shapes,tool=st.tool,act=st.actions.join(' ');if(!showTool)return '';
+function ghost(st,sc,bb){let sh=st.shapes,tool=st.tool,act=st.actions.join(' ');if(!showTool)return '';
  let last=[...sh].reverse().find(x=>x.type==='circle'||x.type==='poly');
  if(/compás/i.test(tool)&&last&&!/escuadra.*compás|regla.*compás/i.test(tool)){
   let O,Q;if(last.type==='circle'){O=last.p[0];Q=a(O,[last.p[1],0])}else if(last.p.length>5){let p=last.p[0],q=last.p[Math.floor(last.p.length/2)],r=last.p.at(-1);O=circlefit(p,q,r);Q=q}
-  if(O&&Q){let dr=s(Q,O),n=rot(u(dr)),head=a(a(O,m(dr,.5)),m(n,-Math.max(20*sc,norm(dr)*.42)));return '<g opacity=".8" stroke="#395f75" fill="none" stroke-linecap="round"><path d="M'+str(O)+' L'+str(head)+' L'+str(Q)+'" stroke-width="'+4*sc+'" /><circle cx="'+num(head[0])+'" cy="'+num(head[1])+'" r="'+3.5*sc+'" fill="#395f75"/><circle cx="'+num(O[0])+'" cy="'+num(O[1])+'" r="'+3.1*sc+'" fill="#173344"/><circle cx="'+num(Q[0])+'" cy="'+num(Q[1])+'" r="'+3.1*sc+'" fill="#bd841f"/></g>'}
+  if(O&&Q)return TXInstrument.compass(O,Q,sc,{tips:false,view:bb});
  }
- let l=[...sh].reverse().find(x=>x.type==='line');if(l&&/regla/i.test(tool)&&!/escuadra/i.test(tool)){let [p,q]=l.p,d=s(q,p);if(norm(d)>1e-5){let n=m(rot(u(d)),12*sc);return '<polygon points="'+[p,q,a(q,n),a(p,n)].map(str).join(' ')+'" fill="#6aafc9" stroke="#3f829b" fill-opacity=".22" stroke-width="'+sc+'"/>'}}
+ let l=[...sh].reverse().find(x=>x.type==='line');if(l&&/regla/i.test(tool)&&!/escuadra/i.test(tool)){let [p,q]=l.p,d=s(q,p);if(norm(d)>1e-5)return TXInstrument.ruler(p,q,sc)}
  return ''
 }
 function go(j){i=Math.max(0,Math.min(D[c].steps.length-1,j));clean=false;render()}
@@ -21,7 +21,7 @@ function render(){let d=D[c],st=d.steps[i];$('case').value=c;$('case-title').tex
  $('ops').replaceChildren(...d.steps.map((st,j)=>[st,j]).filter(([s])=>s.group===st.group).map(([s,j])=>{let e=document.createElement('li'),b=B(s.title,()=>go(j));if(i===j)b.setAttribute('aria-current','step');e.append(b);return e}));
  let all=d.steps.flatMap(x=>x.shapes),bb=box([...d.base,...all]),sc=Math.max(bb[2],bb[3])/570;let vis=clean?all.filter(s=>s.cls==='res'):d.steps.slice(0,i+1).flatMap((st,j)=>st.shapes.map(x=>({...x,cls:j===i&&x.cls==='aux'?'active':x.cls})));
  // Active labels drawn once, on top of lines.
- let svg=$('sheet');svg.setAttribute('viewBox',bb.map(num).join(' '));let shapes=[...d.base,...vis];svg.innerHTML='<title>'+esc(d.title+' — '+st.title)+'</title>'+shapes.filter(x=>x.type!=='point').map(x=>shape(x,sc)).join('')+(!clean?ghost(st,sc):'')+shapes.filter(x=>x.type==='point').map(x=>shape(x,sc)).join('');
+ let svg=$('sheet');svg.setAttribute('viewBox',bb.map(num).join(' '));let shapes=[...d.base,...vis];svg.innerHTML='<title>'+esc(d.title+' — '+st.title)+'</title>'+shapes.filter(x=>x.type!=='point').map(x=>shape(x,sc)).join('')+(!clean?ghost(st,sc,bb):'')+shapes.filter(x=>x.type==='point').map(x=>shape(x,sc)).join('');
  $('only').textContent=clean?'Volver a la operación':'Solo resultado';$('tooltoggle').textContent=showTool?'Ocultar instrumento':'Mostrar instrumento';
  T.render($('tech'),T.detect(st.title+' '+st.actions.join(' '),st.tool));
  for(let id of ['prev','dp']){$(id).disabled=i===0;$(id).onclick=()=>go(i-1)}for(let id of ['next','dn']){$(id).disabled=i===d.steps.length-1;$(id).onclick=()=>go(i+1)}$('ds').textContent=(i+1)+' / '+d.steps.length
